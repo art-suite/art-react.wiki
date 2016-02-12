@@ -1,4 +1,4 @@
-# Why ArtReact?
+# Art.React
 
 ArtReact is inspired by Facebook's React. In fact, it is much the same. However, ArtReact is designed from the ground up to run with the ArtEngine, not the HTML/DOM like Facebook's React. 
 
