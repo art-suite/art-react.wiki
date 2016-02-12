@@ -8,3 +8,15 @@ ArtReact is inspired by Facebook's React. In fact, it is much the same. However,
 - Full Web-Worker support
 - Not designed for HTML first
   - I don't like XML/HTML syntax, so you'll forgive me if I think JSX is an ugly hack.
+
+# Example
+
+The simplest possible component:
+
+```coffeescript
+{createComponentFactory, Rectangle} = require 'art-react'
+
+module.exports = createComponentFactory
+  render: ->
+    Rectangle()
+```
