@@ -11,7 +11,7 @@ ArtReact is inspired by Facebook's React. In fact, it is much the same. However,
 
 # Example
 
-The simplest possible component:
+The simplest possible component in a CommonJS model:
 
 ```coffeescript
 {createComponentFactory, RectangleElement} = require 'art-react'
