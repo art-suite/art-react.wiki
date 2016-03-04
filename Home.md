@@ -14,9 +14,9 @@ ArtReact is inspired by Facebook's React. In fact, it is much the same. However,
 The simplest possible component:
 
 ```coffeescript
-{createComponentFactory, Rectangle} = require 'art-react'
+{createComponentFactory, RectangleElement} = require 'art-react'
 
 module.exports = createComponentFactory
   render: ->
-    Rectangle()
+    RectangleElement()
 ```
