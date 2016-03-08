@@ -1,6 +1,6 @@
 # Art.React
 
-ArtReact is inspired by Facebook's React. In fact, it is much the same. However, ArtReact is designed from the ground up to run with the ArtEngine, not the HTML/DOM like Facebook's React. 
+ArtReact is inspired by Facebook's React. In fact, it is much the same. However, ArtReact is designed from the ground up to run with the ArtEngine, not HTML/DOM. 
 
 - Uses a real, full-featured class system (CoffeeScript + Art.Foundation.BaseObject) rather than an ad-hoc one incompatible with everything else.
 - Supports custom property values types with custom comparators.
