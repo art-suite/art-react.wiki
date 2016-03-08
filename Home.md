@@ -22,3 +22,30 @@ module.exports = createComponentFactory
   render: ->
     RectangleElement()
 ```
+
+### Comparison with Facebook React
+
+```coffeescript
+HelloMessage = createComponentFactory
+  render: -> 
+    TextElement text: "Hello #{@props.name}"
+
+createAndInstantiateTopComponent
+  render: ->
+    CanvasElement
+      canvasId: "myCanvas"
+      HelloMessage name: "John"
+```
+
+```javascript
+var HelloMessage = React.createClass({
+  render: function() {
+    return <div>Hello {this.props.name}</div>;
+  }
+});
+
+ReactDOM.render(
+  <HelloMessage name="John" />,
+  document.getElementById('container')
+);
+```
