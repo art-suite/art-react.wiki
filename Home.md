@@ -26,9 +26,10 @@ module.exports = createComponentFactory
 ### Comparison with Facebook React
 
 ```coffeescript
+# 21 tokens total
 HelloMessage = createComponentFactory
   render: -> 
-    TextElement text: "Hello #{@props.name}"
+    TextElement text: "Hello " + @props.name
 
 createAndInstantiateTopComponent
   render: ->
@@ -38,6 +39,7 @@ createAndInstantiateTopComponent
 ```
 
 ```javascript
+# 51 tokens total
 var HelloMessage = React.createClass({
   render: function() {
     return <div>Hello {this.props.name}</div>;
