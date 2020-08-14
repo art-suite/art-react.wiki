@@ -11,41 +11,23 @@ ArtReact is inspired by Facebook's React. In fact, it is much the same. However,
 
 # Example
 
-The simplest possible component in a CommonJS module:
+ReactJS 2020, with hooks, has closed the gap somewhat for the simplest component, but that gap widens again once you start adding complexity.
+
+Comparison of simplest component-modules:
 
 ```coffeescript
-{createComponentFactory, RectangleElement} = require 'art-react'
+# ArtSuite + CaffeineScript: 16 tokens
+import &ArtReact
 
-module.exports = createComponentFactory
-  render: ->
-    RectangleElement()
+class Hello extends Component
+  render: ({name}) -> TextElement text: name
 ```
 
-### Comparison with Facebook React
+```jsx
+// ReactJS 2020 + JSX: 25 tokens
+import React from 'react';
 
-```coffeescript
-# 21 tokens total
-HelloMessage = createComponentFactory
-  render: -> 
-    TextElement text: "Hello " + @props.name
+const Hello = ({name}) => <div>{name}</div>;
 
-createAndInstantiateTopComponent
-  render: ->
-    CanvasElement
-      canvasId: "myCanvas"
-      HelloMessage name: "John"
-```
-
-```javascript
-// 51 tokens total
-var HelloMessage = React.createClass({
-  render: function() {
-    return <div>Hello {this.props.name}</div>;
-  }
-});
-
-ReactDOM.render(
-  <HelloMessage name="John" />,
-  document.getElementById('container')
-);
+export default Hello;
 ```
