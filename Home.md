@@ -31,3 +31,21 @@ const Hello = ({name}) => <div>{name}</div>;
 
 export default Hello;
 ```
+
+# Future
+
+Planned improvements will bring the minimal ArtReact component module, for a Dom context, which will become `@art-suite/components`, down to:
+
+```coffeescript
+# ArtSuite/Components + CaffeineScript: 10 tokens
+import &@ArtSuite/DomComponents
+
+class Hello extends Component
+  render: -> Div .name
+```
+These planned improvements are:
+
+* CaffeineScript's "dot-reference" which implicitly uses the "value from the last statement" as the base for property access. In the case of the first statement of a function, it refers to the first argument
+* DomComponents will be the version of ArtSuite/Components use for HTML-Dom apps. It'll provide the "Div" method as well as the "Component" class.
+
+> updated as-of August 2020
